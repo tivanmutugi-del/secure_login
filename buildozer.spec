@@ -16,7 +16,7 @@ android.accept_sdk_license = True
 android.build_tools_version = 33.0.2
 android.release_artifact = apk
 p4a.branch = v2024.01.21
-
+android.permissions = INTERNET,POST_NOTIFICATIONS,CAMERA,RECORD_AUDIO,READ_MEDIA_IMAGES,ACCESS_FINE_LOCATION,ACCESS_COARSE_LOCATION,VIBRATE,WAKE_LOCK
 [buildozer]
 log_level = 2
 warn_on_root = 1
