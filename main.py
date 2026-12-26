@@ -75,7 +75,9 @@ class Store:
             "time":datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
             "username":str(user)[:50],"action":action,"status":status})
         self.data["activity"]=self.data["activity"][-MAX_ACTIVITY:]
-        self.save()class LoginScreen(Screen):
+        self.save()  
+        
+  class LoginScreen(Screen):
     def __init__(self,store,**kw):
         super().__init__(**kw)
         self.store=store; self.failed={}; self.locked={}
@@ -198,7 +200,9 @@ class AdminLoginScreen(Screen):
         self.manager.current="admin_dashboard"
 
     def back(self,*a):
-        self.manager.current="login"class NotesScreen(Screen):
+        self.manager.current="login"
+        
+class NotesScreen(Screen):
     def __init__(self,store,**kw):
         super().__init__(**kw)
         self.store=store
